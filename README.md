@@ -1,11 +1,12 @@
-# The Powder Toy — Русский интерфейс с картинками
+# Русификатор The Powder Toy — Russian UI (Повдер Той на русском с картинками)
 
 ![The Powder Toy](https://img.shields.io/badge/The%20Powder%20Toy-v100.1%2B-38bdf8?style=flat-square)
+![Russian UI](https://img.shields.io/badge/Russian%20UI-%D0%A0%D1%83%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80-ef4444?style=flat-square)
 ![LuaJIT](https://img.shields.io/badge/LuaJIT-autorun.lua-22c55e?style=flat-square)
 ![Язык](https://img.shields.io/badge/Язык-Русский-facc15?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-94a3b8?style=flat-square)
 
-Полноценный русский интерфейс для **The Powder Toy** (включая Steam-версию v100.1+), написанный на встроенном движке **LuaJIT** без модификации `Powder.exe`. Заменяет мелкое английское меню на удобный тёмный интерфейс с **цветными пиксельными картинками**, поиском на русском языке, понятными описаниями элементов и готовыми опытами в один клик.
+**Русификатор для The Powder Toy (Steam и обычная версия v100.1+)** — **Powder Toy Russian UI**: полноценный **The Powder Toy на русском языке** и **Повдер Той с понятным интерфейсом и картинками**. Это лёгкий **Lua-мод (`autorun.lua`) без замены `Powder.exe`**, который добавляет полный **перевод всех элементов, стен и инструментов на русский**, удобный тёмный каталог с цветными пиксельными иконками, русский поиск и готовые опыты в один клик.
 
 ---
 
@@ -99,3 +100,7 @@
 
 - Код русского интерфейса (`userdata/ru_ui/`, `autorun.lua`, `.bat`) распространяется по лицензии **MIT** (см. [LICENSE](LICENSE)).
 - Сама игра **The Powder Toy** создаётся сообществом и распространяется под лицензией **GNU GPL v3** — [github.com/The-Powder-Toy/The-Powder-Toy](https://github.com/The-Powder-Toy/The-Powder-Toy).
+
+---
+
+<sub>Теги / ключевые запросы: русификатор The Powder Toy, Powder Toy на русском, Powder Toy Russian UI, Повдер Той на русском с картинками, Повдер Той перевод, TPT Russian mod, локализация The Powder Toy Steam.</sub>
