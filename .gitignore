@@ -1,0 +1,16 @@
+*
+
+!.gitignore
+!README.md
+!LICENSE
+!autorun.lua
+!Запустить_Powder_Toy_RU.bat
+
+!docs/
+!docs/screenshots/
+!docs/screenshots/*.png
+
+!userdata/
+!userdata/autorun.lua
+!userdata/ru_ui/
+!userdata/ru_ui/*.lua
